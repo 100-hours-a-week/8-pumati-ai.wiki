@@ -1,3 +1,5 @@
+<img src="https://github.com/user-attachments/assets/af88622f-8fa0-4c8c-9cac-0da80280742d" alt="KTB_team8_logo" width="400"/>
+
 # AI 모델 설계 과정
 
 | 단계 | 링크 | 승인 여부(진행률) |
